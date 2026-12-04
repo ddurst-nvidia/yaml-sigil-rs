@@ -230,7 +230,8 @@ mod platform {
         if standard_ok == 0 {
             return Err(io::Error::last_os_error());
         }
-        if standard.Directory != directory {
+        // Windows BOOLEAN uses zero for false and any nonzero value for true.
+        if (standard.Directory != 0) != directory {
             return Err(io::Error::new(
                 io::ErrorKind::InvalidData,
                 if directory {
