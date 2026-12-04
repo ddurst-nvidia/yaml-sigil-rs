@@ -44,12 +44,12 @@ curve25519-dalek = { workspace = true }
 ecdsa = { version = "0.17", default-features = false, features = ["algorithm"] }
 ed25519-dalek = { workspace = true }
 # Use the system CSPRNG, including Web Crypto on browser/Node.js WebAssembly.
-getrandom = { version = "0.4", features = ["sys_rng", "wasm_js"] }
+getrandom = { version = "0.4.3", features = ["sys_rng", "wasm_js"] }
 p256 = { workspace = true }
 sha2 = { workspace = true }
 signature = { workspace = true }
-thiserror = "2"
-tracing = "0.1"
+thiserror = "2.0.21"
+tracing = "0.1.44"
 yaml-sigil-core = { workspace = true, default-features = false, features = ["p256-encoding"] }
 yaml-sigil-traits = { workspace = true, default-features = false }
 yaml-sigil-transcription = { workspace = true, default-features = false }
